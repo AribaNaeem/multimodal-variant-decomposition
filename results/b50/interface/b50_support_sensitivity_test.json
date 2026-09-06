@@ -1,0 +1,112 @@
+{
+  "project": "B50 mechanism-aware pharmacological rescueability",
+  "analysis": "support-definition sensitivity",
+  "policies": [
+    {
+      "policy": "strict",
+      "total_rows": 5,
+      "eligible_rows": 1,
+      "abstained_rows": 4,
+      "eligible_fraction": 0.2,
+      "identification_breakdown": {
+        "IDENTIFIED": {
+          "rows": 3,
+          "eligible": 1
+        },
+        "PARTIALLY_IDENTIFIED": {
+          "rows": 1,
+          "eligible": 0
+        },
+        "UNIDENTIFIED": {
+          "rows": 1,
+          "eligible": 0
+        }
+      },
+      "support_breakdown": {
+        "PARTIAL_SUPPORT": {
+          "rows": 1,
+          "eligible": 0
+        },
+        "SUPPORTED": {
+          "rows": 2,
+          "eligible": 1
+        },
+        "UNSUPPORTED": {
+          "rows": 2,
+          "eligible": 0
+        }
+      }
+    },
+    {
+      "policy": "interval",
+      "total_rows": 5,
+      "eligible_rows": 2,
+      "abstained_rows": 3,
+      "eligible_fraction": 0.4,
+      "identification_breakdown": {
+        "IDENTIFIED": {
+          "rows": 3,
+          "eligible": 1
+        },
+        "PARTIALLY_IDENTIFIED": {
+          "rows": 1,
+          "eligible": 1
+        },
+        "UNIDENTIFIED": {
+          "rows": 1,
+          "eligible": 0
+        }
+      },
+      "support_breakdown": {
+        "PARTIAL_SUPPORT": {
+          "rows": 1,
+          "eligible": 0
+        },
+        "SUPPORTED": {
+          "rows": 2,
+          "eligible": 2
+        },
+        "UNSUPPORTED": {
+          "rows": 2,
+          "eligible": 0
+        }
+      }
+    },
+    {
+      "policy": "inclusive",
+      "total_rows": 5,
+      "eligible_rows": 3,
+      "abstained_rows": 2,
+      "eligible_fraction": 0.6,
+      "identification_breakdown": {
+        "IDENTIFIED": {
+          "rows": 3,
+          "eligible": 2
+        },
+        "PARTIALLY_IDENTIFIED": {
+          "rows": 1,
+          "eligible": 1
+        },
+        "UNIDENTIFIED": {
+          "rows": 1,
+          "eligible": 0
+        }
+      },
+      "support_breakdown": {
+        "PARTIAL_SUPPORT": {
+          "rows": 1,
+          "eligible": 1
+        },
+        "SUPPORTED": {
+          "rows": 2,
+          "eligible": 2
+        },
+        "UNSUPPORTED": {
+          "rows": 2,
+          "eligible": 0
+        }
+      }
+    }
+  ],
+  "interpretation": "Sensitivity analysis changes eligibility only. It does not alter the rescue endpoint or imply that partial support is equivalent to full support."
+}

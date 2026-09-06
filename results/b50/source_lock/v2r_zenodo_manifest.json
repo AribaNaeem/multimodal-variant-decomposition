@@ -1,0 +1,32 @@
+{
+  "record_id": 14216036,
+  "doi": "10.5281/zenodo.14216036",
+  "title": "A pharmacological chaperone stabilizer rescues the expression of the vast majority of pathogenic variants in a G protein-coupled receptor",
+  "publication_date": "2024-11-25",
+  "files": [
+    {
+      "name": "attb_ha-v2r_2xbbvci.gb",
+      "bytes": 8636,
+      "checksum": "md5:6d0a7e57fcb32e9a70f73673d25043c5",
+      "download_url": "https://zenodo.org/api/records/14216036/files/attb_ha-v2r_2xbbvci.gb/content"
+    },
+    {
+      "name": "v2R_bc_var_consensus_annot.csv.gz",
+      "bytes": 2874319,
+      "checksum": "md5:d898802051613cd1df3c3970b6561de1",
+      "download_url": "https://zenodo.org/api/records/14216036/files/v2R_bc_var_consensus_annot.csv.gz/content"
+    },
+    {
+      "name": "v2R_all_exp_all_reps_com_and_norm.xlsx",
+      "bytes": 4741415,
+      "checksum": "md5:3bfbfd539c749c560e52395c5c6014b3",
+      "download_url": "https://zenodo.org/api/records/14216036/files/v2R_all_exp_all_reps_com_and_norm.xlsx/content"
+    },
+    {
+      "name": "v2R_dGpreds.xlsx",
+      "bytes": 19190,
+      "checksum": "md5:a9ffdec1a0cc1cb901e857b1c8c1d5e3",
+      "download_url": "https://zenodo.org/api/records/14216036/files/v2R_dGpreds.xlsx/content"
+    }
+  ]
+}

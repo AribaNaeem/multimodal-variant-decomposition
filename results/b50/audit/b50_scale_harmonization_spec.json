@@ -1,0 +1,22 @@
+{
+  "project": "B50 mechanism-aware pharmacological rescueability",
+  "status": "PRE_MODEL_FIXED",
+  "estimand": "Within-target percentile rank of continuous assay-defined rescue delta",
+  "rule": "For each target/context separately, rank rescue_delta with average ranks and divide by the number of complete measurements.",
+  "allowed_use": "Cross-target ranking evaluation only.",
+  "prohibited_use": [
+    "absolute-effect-size comparison between V2R and CFTR",
+    "clinical-response interpretation",
+    "cross-target uncertainty pooling",
+    "model fitting before B05 mechanism intervals are integrated"
+  ],
+  "remaining_blockers": [
+    "uncertainty_interface",
+    "B05_mechanism_intervals",
+    "intervention_specific_biology"
+  ],
+  "row_counts": {
+    "AVPR2": 6575,
+    "CFTR_parental": 201
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "project": "B50 mechanism-aware pharmacological rescueability",
+  "analysis": "mechanism-aware ranking",
+  "direction": "higher_is_better",
+  "rows": 5,
+  "ranked_rows": 3,
+  "abstained_rows": 2,
+  "ranked_fraction": 0.6,
+  "ranking_score": "direction-adjusted midpoint of the declared mechanism interval",
+  "interval_preservation": true,
+  "interval_width_recorded": true,
+  "target_identity_used_as_feature": false,
+  "clinical_interpretation": false
+}

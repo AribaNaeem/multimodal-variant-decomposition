@@ -1,0 +1,41 @@
+[
+  {
+    "dataset_id": "v2r_tolvaptan_surface_expression_2025",
+    "target": "AVPR2",
+    "publication": "https://doi.org/10.1038/s41594-025-01659-6",
+    "data_url": "https://zenodo.org/records/14216036",
+    "data_version": "Zenodo record 14216036; SRA PRJNA1190688",
+    "raw_data_public": true,
+    "variant_level_rescue": true,
+    "mechanism_map_available": false,
+    "biological_replicates": 0,
+    "reference_status": "VERIFIED",
+    "notes": "Tolvaptan rescue of V2R surface-expression variants. Record biological-replicate count from the Methods before eligibility."
+  },
+  {
+    "dataset_id": "cftr_vx661_vx445_surface_expression_2023",
+    "target": "CFTR",
+    "publication": "https://doi.org/10.1016/j.chembiol.2023.05.001",
+    "data_url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA896578/",
+    "data_version": "SRA PRJNA896578; analysis archive Zenodo 7799478",
+    "raw_data_public": true,
+    "variant_level_rescue": true,
+    "mechanism_map_available": false,
+    "biological_replicates": 0,
+    "reference_status": "VERIFIED",
+    "notes": "VX-661 and VX-445 plasma-membrane-expression scan. Record exact replicate structure from Methods before eligibility."
+  },
+  {
+    "dataset_id": "cftr_canx_vx445_surface_expression_2025",
+    "target": "CFTR",
+    "publication": "https://doi.org/10.7554/eLife.107180",
+    "data_url": "https://doi.org/10.17632/ksfmxv8zts.1",
+    "data_version": "Mendeley Data ksfmxv8zts.1",
+    "raw_data_public": true,
+    "variant_level_rescue": true,
+    "mechanism_map_available": false,
+    "biological_replicates": 3,
+    "reference_status": "VERIFIED",
+    "notes": "CANX-dependent CFTR expression and VX-445 pharmacological rescue; retain as an intervention-specific candidate."
+  }
+]

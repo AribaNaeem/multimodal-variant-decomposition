@@ -1,0 +1,12 @@
+{
+  "dataset_id": "v2r_tolvaptan_surface_expression_2025",
+  "source_file": "data/raw/v2r/v2R_all_exp_all_reps_com_and_norm.xlsx",
+  "source_sha256": "01aac59297bc4bbfe2b259963b529369d7d482c7135e8dfaa96aedc582c45e6a",
+  "total_rows": 7791,
+  "missense_rows": 7049,
+  "complete_rescue_measurements": 6575,
+  "stop_rows": 371,
+  "outcome_definition": "Tol_comb minus ctrls_comb",
+  "uncertainty_definition": "sqrt(Tol_sem^2 + ctrls_sem^2); independence approximation",
+  "warning": "This is a continuous assay-defined rescue score. No clinical-rescue interpretation or threshold is applied."
+}

@@ -1,0 +1,16 @@
+variant_id,mechanism_dimension,lower_bound,upper_bound,identification_status,support_status,uncertainty_type,source_dataset,eligible,support_policy
+v1,stability,-1.0,-0.5,IDENTIFIED,SUPPORTED,NONE,synthetic,True,strict
+v2,stability,-0.8,-0.2,PARTIALLY_IDENTIFIED,SUPPORTED,IDENTIFIED_SET,synthetic,False,strict
+v3,stability,-0.4,0.1,IDENTIFIED,PARTIAL_SUPPORT,CONFIDENCE_INTERVAL,synthetic,False,strict
+v4,stability,0.2,0.8,IDENTIFIED,UNSUPPORTED,NONE,synthetic,False,strict
+v5,stability,-0.1,0.3,UNIDENTIFIED,UNSUPPORTED,OTHER,synthetic,False,strict
+v1,stability,-1.0,-0.5,IDENTIFIED,SUPPORTED,NONE,synthetic,True,interval
+v2,stability,-0.8,-0.2,PARTIALLY_IDENTIFIED,SUPPORTED,IDENTIFIED_SET,synthetic,True,interval
+v3,stability,-0.4,0.1,IDENTIFIED,PARTIAL_SUPPORT,CONFIDENCE_INTERVAL,synthetic,False,interval
+v4,stability,0.2,0.8,IDENTIFIED,UNSUPPORTED,NONE,synthetic,False,interval
+v5,stability,-0.1,0.3,UNIDENTIFIED,UNSUPPORTED,OTHER,synthetic,False,interval
+v1,stability,-1.0,-0.5,IDENTIFIED,SUPPORTED,NONE,synthetic,True,inclusive
+v2,stability,-0.8,-0.2,PARTIALLY_IDENTIFIED,SUPPORTED,IDENTIFIED_SET,synthetic,True,inclusive
+v3,stability,-0.4,0.1,IDENTIFIED,PARTIAL_SUPPORT,CONFIDENCE_INTERVAL,synthetic,True,inclusive
+v4,stability,0.2,0.8,IDENTIFIED,UNSUPPORTED,NONE,synthetic,False,inclusive
+v5,stability,-0.1,0.3,UNIDENTIFIED,UNSUPPORTED,OTHER,synthetic,False,inclusive
