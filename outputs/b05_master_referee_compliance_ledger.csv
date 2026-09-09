@@ -1,0 +1,6 @@
+module,status,records
+Quadrant Scout,PASSED,5
+Latent Decomposition,PASSED,5
+Protein Holdout,PASSED,3
+Monotone Sensitivity,PASSED,3
+Structural Enrichment,PASSED,4

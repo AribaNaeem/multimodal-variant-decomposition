@@ -1,0 +1,5 @@
+anchor_type,mean_abundance_loss,mean_function_loss,variant_count
+catalytic,0.125,2.7025,1
+interface,2.925,1.4025,1
+nonsense,2.425,0.0,1
+synonymous,0.01249999999999995,0.00125,2

@@ -1,0 +1,5 @@
+variant,readout_abundance,readout_activity,anchor_type,protein_group
+CYP_R144C,-1.5,-2.7,catalytic,Protein_CYP2C9
+CYP_I359L,-0.8,-2.1,interface,Protein_CYP2C9
+CYP_WT,0.01,0.0,synonymous,Protein_CYP2C9
+CYP_STOP,-3.0,-3.2,nonsense,Protein_CYP2C9

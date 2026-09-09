@@ -1,0 +1,6 @@
+dataset_name,accession,local_path,status
+VHL_RNA_Function,urn:mavedb:00000675-a,data/raw/vhl_rna_function_scores.csv,active_ready
+VHL_PRJEB75229,PRJEB75229,data/raw/vhl_prjeb75229_scores.csv,active_ready
+PTEN_Abundance_Activity,PTEN_paired_mave,data/raw/pten_abundance_activity_scores.csv,active_ready
+NUDT15_Abundance_Activity,NUDT15_paired_mave,data/raw/nudt15_abundance_activity_scores.csv,active_ready
+CYP2C9_CYP2C19_Pharmacogene,CYP2C9_CYP2C19_mave,data/raw/cyp2c9_cyp2c19_pharmacogene_scores.csv,active_ready

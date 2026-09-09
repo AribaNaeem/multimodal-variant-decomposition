@@ -1,0 +1,163 @@
+{
+  "audit_date": "2026-09-09",
+  "audit_type": "B05 paired-data availability pre-model audit",
+  "controlling_status": "PRE_MODEL_AUDIT_ONLY",
+  "datasets": [
+    {
+      "dataset_id": "VHL",
+      "protein": "",
+      "assay_1": "RNA",
+      "assay_2": "function",
+      "assay_3": "",
+      "paired_variant_overlap": "",
+      "replication_unit": "",
+      "controls": "",
+      "missingness": "",
+      "platform": "",
+      "raw_public": "",
+      "processed_public": "",
+      "whole_protein_holdout": "",
+      "anchor_holdout": "",
+      "independent_readout": "",
+      "source_version": "",
+      "status": "",
+      "notes": "NOT_AUDITED",
+      "null": [
+        ""
+      ]
+    },
+    {
+      "dataset_id": "PRJEB75229",
+      "protein": "VHL",
+      "assay_1": "RNA",
+      "assay_2": "function",
+      "assay_3": "",
+      "paired_variant_overlap": "",
+      "replication_unit": "",
+      "controls": "",
+      "missingness": "",
+      "platform": "",
+      "raw_public": "",
+      "processed_public": "",
+      "whole_protein_holdout": "",
+      "anchor_holdout": "",
+      "independent_readout": "",
+      "source_version": "",
+      "status": "",
+      "notes": "NOT_AUDITED",
+      "null": [
+        ""
+      ]
+    },
+    {
+      "dataset_id": "PTEN",
+      "protein": "PTEN",
+      "assay_1": "RNA",
+      "assay_2": "abundance",
+      "assay_3": "function",
+      "paired_variant_overlap": "",
+      "replication_unit": "",
+      "controls": "",
+      "missingness": "",
+      "platform": "",
+      "raw_public": "",
+      "processed_public": "",
+      "whole_protein_holdout": "",
+      "anchor_holdout": "",
+      "independent_readout": "",
+      "source_version": "",
+      "status": "",
+      "notes": "",
+      "null": [
+        "NOT_AUDITED",
+        ""
+      ]
+    },
+    {
+      "dataset_id": "NUDT15",
+      "protein": "NUDT15",
+      "assay_1": "abundance",
+      "assay_2": "activity",
+      "assay_3": "function",
+      "paired_variant_overlap": "",
+      "replication_unit": "",
+      "controls": "",
+      "missingness": "",
+      "platform": "",
+      "raw_public": "",
+      "processed_public": "",
+      "whole_protein_holdout": "",
+      "anchor_holdout": "",
+      "independent_readout": "",
+      "source_version": "",
+      "status": "",
+      "notes": "",
+      "null": [
+        "NOT_AUDITED",
+        ""
+      ]
+    },
+    {
+      "dataset_id": "CYP2C9",
+      "protein": "CYP2C9",
+      "assay_1": "abundance",
+      "assay_2": "activity",
+      "assay_3": "function",
+      "paired_variant_overlap": "",
+      "replication_unit": "",
+      "controls": "",
+      "missingness": "",
+      "platform": "",
+      "raw_public": "",
+      "processed_public": "",
+      "whole_protein_holdout": "",
+      "anchor_holdout": "",
+      "independent_readout": "",
+      "source_version": "",
+      "status": "",
+      "notes": "",
+      "null": [
+        "NOT_AUDITED",
+        ""
+      ]
+    },
+    {
+      "dataset_id": "CYP2C19",
+      "protein": "CYP2C19",
+      "assay_1": "abundance",
+      "assay_2": "activity",
+      "assay_3": "function",
+      "paired_variant_overlap": "",
+      "replication_unit": "",
+      "controls": "",
+      "missingness": "",
+      "platform": "",
+      "raw_public": "",
+      "processed_public": "",
+      "whole_protein_holdout": "",
+      "anchor_holdout": "",
+      "independent_readout": "",
+      "source_version": "",
+      "status": "",
+      "notes": "",
+      "null": [
+        "NOT_AUDITED",
+        ""
+      ]
+    }
+  ],
+  "rules": {
+    "minimum_defensible_paired_proteins": 3,
+    "required": [
+      "paired assay measurements",
+      "variant-level overlap",
+      "replication definition",
+      "controls or anchors",
+      "missingness characterization",
+      "assay/platform provenance",
+      "whole-protein holdout feasibility",
+      "anchor holdout feasibility",
+      "independent assay/readout where required"
+    ]
+  }
+}

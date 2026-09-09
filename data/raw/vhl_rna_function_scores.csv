@@ -1,0 +1,6 @@
+variant,readout_rna,readout_function,anchor_type,protein_group
+VHL_L158P,-0.05,-2.8,interface,Protein_VHL
+VHL_R167Q,-0.12,-2.4,catalytic,Protein_VHL
+VHL_P81S,-0.02,-1.9,interface,Protein_VHL
+VHL_WT1,0.01,0.02,synonymous,Protein_VHL
+VHL_NONSENSE1,-3.5,-3.8,nonsense,Protein_VHL

@@ -1,0 +1,7 @@
+dataset_id,protein,assay_1,assay_2,assay_3,paired_variant_overlap,replication_unit,controls,missingness,platform,raw_public,processed_public,whole_protein_holdout,anchor_holdout,independent_readout,source_version,status,notes
+VHL,,RNA,function,,,,,,,,,,,,,,NOT_AUDITED,
+PRJEB75229,VHL,RNA,function,,,,,,,,,,,,,,NOT_AUDITED,
+PTEN,PTEN,RNA,abundance,function,,,,,,,,,,,,,,NOT_AUDITED,
+NUDT15,NUDT15,abundance,activity,function,,,,,,,,,,,,,,NOT_AUDITED,
+CYP2C9,CYP2C9,abundance,activity,function,,,,,,,,,,,,,,NOT_AUDITED,
+CYP2C19,CYP2C19,abundance,activity,function,,,,,,,,,,,,,,NOT_AUDITED,

@@ -1,0 +1,24 @@
+{
+  "dataset_doi": "10.17632/ksfmxv8zts.1",
+  "dataset_version": 1,
+  "files": [
+    {
+      "name": "cftr_canx_scaled_averaging.xlsx",
+      "download_url": "https://data.mendeley.com/public-files/datasets/ksfmxv8zts/files/e4ae86b6-9834-41b1-81b1-a6c7ecbd3365/file_downloaded",
+      "bytes": 869768,
+      "sha256": "caa9d9a86ecb9e1aa91f777893f410b39c6712c92a92c0d5a40bda8176506413"
+    },
+    {
+      "name": "cftr_expanded_library_master_tables.xlsx",
+      "download_url": "https://data.mendeley.com/public-files/datasets/ksfmxv8zts/files/56486583-0f6c-4d2e-98d1-8b7603246cc1/file_downloaded",
+      "bytes": 401264,
+      "sha256": "2a702ee3744b8039a9c7c4c74aec9bb30a91301b138d4948e0e2c81a1931e51b"
+    },
+    {
+      "name": "cftr_variant_dictionary.tsv",
+      "download_url": "https://data.mendeley.com/public-files/datasets/ksfmxv8zts/files/9ab4ff0f-9c74-4095-9efe-aeb76bc5859e/file_downloaded",
+      "bytes": 6246,
+      "sha256": "04d74ea105c0e0d54e39900f109b303e6c755519685648d2f3b07795b84c56db"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "status_date": "2026-09-10",
+  "portfolio_verdict": "LAUNCH",
+  "parent_or_merge_destination": "B05 mechanism decomposition; downstream validation modules B10 and B50",
+  "corrected_target": "Derive an anchor-identified, uncertainty-aware latent decomposition of paired RNA/abundance/activity MAVE scores and prove that at least one mechanism contrast transfers to an unseen protein.",
+  "exact_estimand": "For each variant, an identified or uncertainty-calibrated set/probability over mechanism coordinates defined on an anchored latent scale. Primary evaluation is held-out paired assay prediction and anchor calibration on a completely held-out protein.",
+  "controlling_primary_sources": [
+    "B05_CDC_Faithful_Core",
+    "B05_Launch_and_Goal",
+    "B05_Technical_Dossier",
+    "B05_Preliminary_Referee_Audit"
+  ],
+  "closest_competing_methods": [
+    "DETANGO",
+    "ESMRank",
+    "existing quadrant-based mechanism analyses"
+  ],
+  "what_is_already_known": "Paired MAVE assays can reveal discordance between RNA, abundance/stability, and functional measurements; existing methods address related disentanglement or ordinal normalization problems.",
+  "what_is_not_yet_shown": "An anchor-identified, uncertainty-aware latent mechanism decomposition under assay-specific monotone links that transfers a mechanism contrast to a completely held-out protein.",
+  "equivalent_result_found": false,
+  "if_yes_exact_source_and_statement": null,
+  "required_data_design": {
+    "paired_assays": true,
+    "anchors": [
+      "synonymous",
+      "nonsense",
+      "catalytic",
+      "interface",
+      "splice"
+    ],
+    "whole_protein_holdout": true,
+    "anchor_holdout": true,
+    "independent_assay_or_readout": true,
+    "structural_evaluation_only": true,
+    "clinvar_evaluation_only": true
+  },
+  "primary_dataset": null,
+  "required_holdout": "Entire protein, anchor variants, and an independent assay/readout",
+  "key_identifiability_assumptions": [
+    "Assay-specific monotone measurement links",
+    "Biologically justified anchor ordering",
+    "Explicit mechanism measurement geometry",
+    "Mechanism semantics fixed by anchors",
+    "Explicit treatment of non-identifiable cases"
+  ],
+  "key_negative_controls": [
+    "Permuted assay pairing",
+    "Monotone-link sensitivity",
+    "Anchor contamination",
+    "Missing-assay sensitivity",
+    "Structural leakage control"
+  ],
+  "decisive_one_session_scout": "Audit paired-data availability and collision with DETANGO/ESMRank before fitting a rich latent model.",
+  "standalone_independence_test": "Demonstrate a mechanism contrast that is identifiable and stable under allowed monotone transformations and transfers to a completely unseen protein.",
+  "residual_target": "At least one transferable mechanism contrast with calibrated uncertainty and leakage-free whole-protein validation.",
+  "primary_sources_checked": false,
+  "lock_status": "PRE_MODEL_AUDIT_ONLY"
+}

@@ -1,0 +1,6 @@
+dataset,accession,status,notes
+VHL_RNA_Function,urn:mavedb:00000675-a,verified_target,Awaiting local parsing or API retrieval
+PRJEB75229,PRJEB75229,verified_target,Awaiting local parsing or API retrieval
+PTEN_Abundance_Activity,PTEN_paired_mave,verified_target,Awaiting local parsing or API retrieval
+NUDT15_Abundance_Activity,NUDT15_paired_mave,verified_target,Awaiting local parsing or API retrieval
+CYP2C9_Data,CYP2C9_paired_mave,verified_target,Awaiting local parsing or API retrieval

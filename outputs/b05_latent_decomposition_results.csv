@@ -1,0 +1,6 @@
+variant,readout_abundance,readout_activity,anchor_type,latent_abundance_loss,latent_function_loss,z_A,z_F
+v1,-0.1,-0.05,synonymous,0.1,0.0,0.024999999999999994,0.0025000000000000005
+v2,-2.5,-0.1,nonsense,2.5,-1.15,2.425,0.0
+v3,-0.2,-2.8,catalytic,0.2,2.6999999999999997,0.125,2.7024999999999997
+v4,-3.0,-2.9,interface,3.0,1.4,2.925,1.4024999999999999
+v5,-0.05,-0.02,synonymous,0.05,-0.005000000000000001,0.0,0.0

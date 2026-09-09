@@ -1,0 +1,6 @@
+variant,readout_abundance,readout_activity,anchor_type,quadrant_class
+v1,-0.1,-0.05,synonymous,neutral
+v2,-2.5,-0.1,nonsense,abundance_defect
+v3,-0.2,-2.8,catalytic,activity_defect
+v4,-3.0,-2.9,interface,double_defect
+v5,-0.05,-0.02,synonymous,neutral

@@ -1,0 +1,6 @@
+variant,readout_abundance,readout_activity,anchor_type
+v1,-0.1,-0.05,synonymous
+v2,-2.5,-0.1,nonsense
+v3,-0.2,-2.8,catalytic
+v4,-3.0,-2.9,interface
+v5,-0.05,-0.02,synonymous
