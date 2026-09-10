@@ -1,0 +1,18 @@
+{
+  "project": "B50 mechanism-aware pharmacological rescueability",
+  "interface_version": "B50-MECHANISM-INTERFACE-v1",
+  "rows": 5,
+  "prediction_status_counts": {
+    "ABSTAIN": 3,
+    "ELIGIBLE": 2
+  },
+  "abstention_reason_counts": {
+    "partial_support_requires_explicit_rule": 1,
+    "supported_identified_or_partially_identified": 2,
+    "unidentified_mechanism": 1,
+    "unsupported_mechanism_region": 1
+  },
+  "eligible_fraction": 0.4,
+  "abstention_fraction": 0.6,
+  "policy": "B50 predicts only inside declared support. Partial support abstains until a separate sensitivity rule is explicitly prespecified."
+}

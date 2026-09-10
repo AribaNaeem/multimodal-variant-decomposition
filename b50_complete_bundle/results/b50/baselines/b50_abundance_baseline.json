@@ -1,0 +1,25 @@
+{
+  "project": "B50 mechanism-aware pharmacological rescueability",
+  "analysis": "abundance-only baseline",
+  "predictor": "baseline_score",
+  "predictor_harmonization": "within-target percentile rank",
+  "outcome": "rescue_delta_percentile_within_target",
+  "target_identity_used_as_feature": false,
+  "results": [
+    {
+      "target": "AVPR2",
+      "n": 6575,
+      "spearman_rank_correlation": -0.7690977941475657,
+      "pearson_correlation": -0.7690977941475641,
+      "mean_absolute_rank_error": 0.4673995807370354
+    },
+    {
+      "target": "CFTR",
+      "n": 201,
+      "spearman_rank_correlation": 0.885979015812029,
+      "pearson_correlation": 0.8859790158120292,
+      "mean_absolute_rank_error": 0.10752209103735057
+    }
+  ],
+  "interpretation": "This is a descriptive abundance-only comparator. It does not establish causality or clinical response."
+}

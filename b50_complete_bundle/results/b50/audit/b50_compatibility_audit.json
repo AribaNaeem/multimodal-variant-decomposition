@@ -1,0 +1,76 @@
+{
+  "project": "B50 mechanism-aware pharmacological rescueability",
+  "primary_comparison": "AVPR2/tolvaptan versus CFTR/VX-445+VX-661 parental",
+  "dataset_summaries": [
+    {
+      "label": "V2R all variants",
+      "rows": 7791,
+      "missense_rows": 7049,
+      "complete_rescue_measurements": 6575
+    },
+    {
+      "label": "CFTR parental context",
+      "rows": 222,
+      "missense_rows": 201,
+      "complete_rescue_measurements": 201
+    }
+  ],
+  "checks": [
+    {
+      "attribute": "endpoint_domain",
+      "v2r": "plasma_membrane_expression",
+      "cftr_parental": "plasma_membrane_expression",
+      "status": "PASS",
+      "rationale": "Both source tables quantify a plasma-membrane/surface-expression outcome."
+    },
+    {
+      "attribute": "intervention",
+      "v2r": "tolvaptan",
+      "cftr_parental": "VX-445+VX-661",
+      "status": "REVIEW_REQUIRED",
+      "rationale": "Different drugs, protein targets, and pharmacological mechanisms."
+    },
+    {
+      "attribute": "intervention_class",
+      "v2r": "direct_binding_pharmacological_chaperone",
+      "cftr_parental": "direct_binding_cftr_corrector",
+      "status": "REVIEW_REQUIRED",
+      "rationale": "Both are rescue-oriented small-molecule interventions, but target-specific action is unresolved."
+    },
+    {
+      "attribute": "measurement_scale",
+      "v2r": "normalized_surface_expression_score",
+      "cftr_parental": "relative_to_wild_type_intensity",
+      "status": "BLOCK",
+      "rationale": "V2R uses a normalized surface-expression score; CFTR uses relative intensity normalized to wild type."
+    },
+    {
+      "attribute": "uncertainty_interface",
+      "v2r": "reported SEM",
+      "cftr_parental": "reported standard deviation",
+      "status": "BLOCK",
+      "rationale": "Uncertainty types differ and cannot be treated as interchangeable."
+    },
+    {
+      "attribute": "experimental_context",
+      "v2r": "NOT_YET_AUDITED",
+      "cftr_parental": "HEK293T",
+      "status": "REVIEW_REQUIRED",
+      "rationale": "V2R cell system and timing still require source-methods verification."
+    },
+    {
+      "attribute": "mechanism_intervals_from_B05",
+      "v2r": "not integrated",
+      "cftr_parental": "not integrated",
+      "status": "BLOCK",
+      "rationale": "B05 mechanism intervals are required before mechanism-aware modeling."
+    }
+  ],
+  "cross_target_modeling_allowed": false,
+  "blocking_conditions": [
+    "measurement_scale",
+    "uncertainty_interface",
+    "mechanism_intervals_from_B05"
+  ],
+  "next_action": "Obtain B05 mechanism intervals; define a prespecified scale-harmonization rule; and verify V2R assay context before any transfer model."
+}

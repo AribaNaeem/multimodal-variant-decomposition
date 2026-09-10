@@ -1,0 +1,8 @@
+attribute,v2r,cftr_parental,status,rationale
+endpoint_domain,plasma_membrane_expression,plasma_membrane_expression,PASS,Both source tables quantify a plasma-membrane/surface-expression outcome.
+intervention,tolvaptan,VX-445+VX-661,REVIEW_REQUIRED,"Different drugs, protein targets, and pharmacological mechanisms."
+intervention_class,direct_binding_pharmacological_chaperone,direct_binding_cftr_corrector,REVIEW_REQUIRED,"Both are rescue-oriented small-molecule interventions, but target-specific action is unresolved."
+measurement_scale,normalized_surface_expression_score,relative_to_wild_type_intensity,BLOCK,V2R uses a normalized surface-expression score; CFTR uses relative intensity normalized to wild type.
+uncertainty_interface,reported SEM,reported standard deviation,BLOCK,Uncertainty types differ and cannot be treated as interchangeable.
+experimental_context,NOT_YET_AUDITED,HEK293T,REVIEW_REQUIRED,V2R cell system and timing still require source-methods verification.
+mechanism_intervals_from_B05,not integrated,not integrated,BLOCK,B05 mechanism intervals are required before mechanism-aware modeling.

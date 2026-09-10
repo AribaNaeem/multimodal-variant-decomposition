@@ -1,0 +1,6 @@
+variant_id,mechanism_dimension,lower_bound,upper_bound,identification_status,support_status,uncertainty_type,source_dataset,prediction_status,abstention_reason,interval_width,mechanism_midpoint
+v1,stability,-1.0,-0.5,IDENTIFIED,SUPPORTED,NONE,synthetic,ELIGIBLE,supported_identified_or_partially_identified,0.5,-0.75
+v2,stability,-0.8,-0.2,PARTIALLY_IDENTIFIED,SUPPORTED,IDENTIFIED_SET,synthetic,ELIGIBLE,supported_identified_or_partially_identified,0.6000000000000001,-0.5
+v3,stability,-0.4,0.1,IDENTIFIED,PARTIAL_SUPPORT,CONFIDENCE_INTERVAL,synthetic,ABSTAIN,partial_support_requires_explicit_rule,0.5,-0.15000000000000002
+v4,stability,0.2,0.8,IDENTIFIED,UNSUPPORTED,NONE,synthetic,ABSTAIN,unsupported_mechanism_region,0.6000000000000001,0.5
+v5,stability,-0.1,0.3,UNIDENTIFIED,UNSUPPORTED,OTHER,synthetic,ABSTAIN,unidentified_mechanism,0.4,0.09999999999999999

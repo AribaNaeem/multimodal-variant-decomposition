@@ -1,0 +1,42 @@
+{
+  "project": "B50 mechanism-aware pharmacological rescueability",
+  "eligible_source_count": 0,
+  "compatible_cross_target_pair_count": 0,
+  "models_allowed": false,
+  "source_audit": [
+    {
+      "dataset_id": "v2r_tolvaptan_surface_expression_2025",
+      "target": "AVPR2",
+      "eligible_for_modeling": false,
+      "missing_fields": [],
+      "failed_gates": [
+        "mechanism_map_available",
+        "biological_replicates_recorded"
+      ],
+      "notes": "Tolvaptan rescue of V2R surface-expression variants. Record biological-replicate count from the Methods before eligibility."
+    },
+    {
+      "dataset_id": "cftr_vx661_vx445_surface_expression_2023",
+      "target": "CFTR",
+      "eligible_for_modeling": false,
+      "missing_fields": [],
+      "failed_gates": [
+        "mechanism_map_available",
+        "biological_replicates_recorded"
+      ],
+      "notes": "VX-661 and VX-445 plasma-membrane-expression scan. Record exact replicate structure from Methods before eligibility."
+    },
+    {
+      "dataset_id": "cftr_canx_vx445_surface_expression_2025",
+      "target": "CFTR",
+      "eligible_for_modeling": false,
+      "missing_fields": [],
+      "failed_gates": [
+        "mechanism_map_available"
+      ],
+      "notes": "CANX-dependent CFTR expression and VX-445 pharmacological rescue; retain as an intervention-specific candidate."
+    }
+  ],
+  "endpoint_missing_fields": {},
+  "next_action": "Do not model. Resolve data-access, metadata, or endpoint-compatibility failures."
+}

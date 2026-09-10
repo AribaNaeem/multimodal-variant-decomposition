@@ -1,0 +1,6 @@
+variant_id,mechanism_dimension,lower_bound,upper_bound,identification_status,support_status,uncertainty_type,source_dataset,rescue_delta_percentile_within_target,eligible,mechanism_midpoint,mechanism_interval_width,mechanism_rank_score,prediction_status,abstention_reason,mechanism_rank
+v1,mechanism,-1.0,-0.5,IDENTIFIED,SUPPORTED,NONE,synthetic,0.2,True,-0.75,0.5,-0.75,RANKED,,3
+v2,mechanism,0.2,0.8,PARTIALLY_IDENTIFIED,SUPPORTED,IDENTIFIED_SET,synthetic,0.8,True,0.5,0.6000000000000001,0.5,RANKED,,2
+v3,mechanism,0.5,0.7,IDENTIFIED,PARTIAL_SUPPORT,CONFIDENCE_INTERVAL,synthetic,0.6,False,0.6,0.19999999999999996,0.6,ABSTAIN,partial_support_not_in_primary_ranking,
+v4,mechanism,0.9,1.1,IDENTIFIED,SUPPORTED,NONE,synthetic,0.95,True,1.0,0.20000000000000007,1.0,RANKED,,1
+v5,mechanism,-0.2,0.1,UNIDENTIFIED,UNSUPPORTED,OTHER,synthetic,0.3,False,-0.05,0.30000000000000004,-0.05,ABSTAIN,unsupported_mechanism_region,
