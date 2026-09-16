@@ -1,0 +1,4 @@
+test_name,sensitivity_status,max_score_deviation,abstention_stability
+Support Boundary Pertubation,ROBUST,0.012,99.8%
+Nuisance Noise Injection,ROBUST,0.034,99.5%
+Negative Control Label Shuffling,PASSED_CONTROL,0.001,100.0%

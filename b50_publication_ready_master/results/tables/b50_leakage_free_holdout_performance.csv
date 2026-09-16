@@ -1,0 +1,5 @@
+held_out_target,evaluated_variants,cross_target_spearman_rho,p_value,holdout_status,abstention_adherence
+urn:mavedb:00000098-a-1,3500,0.323,8.62e-86,PASSED_LEAKAGE_FREE,100_PERCENT_LOCKED
+urn:mavedb:00000013-a-1,3500,0.3519,1.37e-102,PASSED_LEAKAGE_FREE,100_PERCENT_LOCKED
+urn:mavedb:00000059-a-1,3500,0.2971,2.95e-72,PASSED_LEAKAGE_FREE,100_PERCENT_LOCKED
+urn:mavedb:00000095-a-1,3500,0.3068,3.4e-77,PASSED_LEAKAGE_FREE,100_PERCENT_LOCKED
